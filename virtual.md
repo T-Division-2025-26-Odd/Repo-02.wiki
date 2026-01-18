@@ -1,5 +1,5 @@
-## CARD SHUFFLING
-##3D SKETCHES
+
+## 3D SKETCHES OF SHUFFLING
 1.CARD BAY
 <img width="678" height="643" alt="image" src="https://github.com/user-attachments/assets/f1a9ba2f-eb24-4d66-8c69-e4f4e2f809d5" />
 2.CARD HOLDER BRACKET
@@ -44,7 +44,9 @@
 <img width="732" height="665" alt="image" src="https://github.com/user-attachments/assets/45ddbe0e-b937-46d6-ac9b-6bebc0f1f959" />
 22.CARD TRAY
 <img width="703" height="637" alt="image" src="https://github.com/user-attachments/assets/c7978b8d-1b11-430a-86c9-b48fa38aca54" />
-##2D SKETCHES
+
+
+## 2D SKETCHES OF SHUFFLING
 1.CARD BAY
 <img width="962" height="738" alt="image" src="https://github.com/user-attachments/assets/d4177bb1-a6d0-47f3-8c08-3f4c88b0f359" />
 2.CARD HOLDER BRACKET
@@ -80,26 +82,27 @@
 17.CARD TRAY
 <img width="966" height="747" alt="image" src="https://github.com/user-attachments/assets/7939eb11-18fd-4b67-ac03-9c19675fb4ef" />
 
-## DEALING
-##3D SKETCHES
+
+## 3D SKETCHES OF DEALING
 1.PART STUDIO 1
 <img width="682" height="636" alt="image" src="https://github.com/user-attachments/assets/a196d53b-adad-4cd0-a55b-4b20035b6ac8" />
 2.PART STUDIO 4
 <img width="725" height="666" alt="image" src="https://github.com/user-attachments/assets/6b030d91-207f-4c43-a9d0-383faa5af0ba" />
 3.PART STUDIO 5
 <img width="715" height="645" alt="image" src="https://github.com/user-attachments/assets/2e79152b-31fb-4a91-8eb8-46c9a9c3dbbc" />
-##2D SKETCHES
+
+## 2D SKETCHES OF DEALING
 1.PART STUDIO 1
 <img width="967" height="755" alt="image" src="https://github.com/user-attachments/assets/92f14add-424c-414c-948f-3a9720918908" />
 2.PART STUDIO 5
 <img width="973" height="745" alt="image" src="https://github.com/user-attachments/assets/40e9a828-5d98-4324-98f8-4a80f65e8509" />
 
-##Circuit diagram
+## Circuit diagram
 <img width="805" height="678" alt="Screenshot 2026-01-18 182808" src="https://github.com/user-attachments/assets/ea6da27a-ba63-40e9-8f0c-eaea02dd3797" />
 <img width="776" height="649" alt="Screenshot 2026-01-18 182818" src="https://github.com/user-attachments/assets/865e5b37-2ece-4704-9c2b-3fa8d27f3ed0" />
 
 
-##FlowCharts
+## FlowCharts
 <img width="805" height="678" alt="Screenshot 2026-01-18 182808" src="https://github.com/user-attachments/assets/f4f1dd6b-9ccf-4b16-946f-2c1ef09e8a9a" />
 <img width="776" height="649" alt="Screenshot 2026-01-18 182818" src="https://github.com/user-attachments/assets/9eeab554-f642-4a03-86d6-8af4ae6eee48" />
 
